@@ -1,60 +1,60 @@
 {
-  "updated": "2026-11-28T19:58:41.564830+00:00",
+  "updated": "2026-11-29T07:22:14.537840+00:00",
   "hero": {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "source": "TechCrunch",
-    "published_at": "2026-11-28T17:46:47+00:00",
-    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "category": "tech",
-    "score": 5.485
+    "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+    "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published_at": "2026-11-29T07:19:21+00:00",
+    "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+    "category": "politics",
+    "score": 5.709
   },
   "items": [
     {
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
       "source": "Al Jazeera",
-      "published_at": "2026-11-28T18:06:10+00:00",
-      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+      "published_at": "2026-11-29T03:03:48+00:00",
+      "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
       "category": "conflicts",
-      "score": 5.193
+      "score": 5.475
     },
     {
-      "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-28T17:02:37+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 5.074
+      "title": "Eight European countries call on Palestinian Authority to hold elections",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-11-29T04:40:10+00:00",
+      "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+      "category": "politics",
+      "score": 4.181
     },
     {
-      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5",
-      "source": "AP News",
-      "published_at": "2026-11-28T17:30:00+00:00",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "category": "tech",
+      "score": 3.862
+    },
+    {
+      "title": "OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEtTQkowQkpvVkpyUElkaGpyOWVXMjlUcE9qcDBqQTNxemJFX0dHVERIa3M4aGt4bW5hdG5YMDh2SlVBSmlXR0E5OTlKdlI5RVpFVU1taUJ3cEx4NFBYNVc3S1VqczRlOTFjMld0SHA5QnhWZUpLVGJwX2pZVFhBak5ZT3kwY2NXT3hqY01VUEFxaUphck1SVFhPRzlwSWowcVpLOA?oc=5",
+      "source": "Benzinga",
+      "published_at": "2026-11-29T06:30:12+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.965
-    },
-    {
-      "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX0JWQXFYWWxKRlByMTlDWTN1VmVuYnlzY25zTGVfOS1XYVFFNnpRNnNuclVnRXJ1c2p0dG9kdDRyU0dsUWVTYWtkOC1SX3doODNwTWU3Z2tzRkcyczhLanRtMERfWnlLYUZpbTY1MUhCUWs5Q1BzT2dpc1JrREt2Ymt1TUJzNVJJTUV5c1FJODNtZTdiNXMzdkFNU2d1TDNtc2QybnFEMWFQMW90ZkFrSnZEOVRGVVQxemkxa9IBwgFBVV95cUxOVFB1WnlfLVExS29iam5QVVdYa2FnaVRkUTV4cFU0SUlqLU1VYk5UOGtGNnRQR2w5cF9aVVRORnVLTXNSVXhpbnBrTzE3NTdoUFFLR1VNVmVkUzRzN1NVN0dtd09iUmxidC1aVENId0JvWVNFbEVpV1N1YXN6dWhTLWhuYWJsb0RFSlVoVlNPU3gwVkI3UGRBcmlDS2ZQM1VYZVFxd0JOUV9MNjVkR0JVbzlYSGJpZ0tMQktNX2Zmc3FtQQ?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published_at": "2026-11-28T18:00:00+00:00",
-      "summary": "",
-      "category": "resources",
-      "score": 4.259
+      "score": 3.387
     }
   ],
   "hero_history": [
+    "Israeli leadership rivals to hold critical talks to break election deadlock",
     "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "Iraq in talks with OPEC for higher oil production ceiling, minister says",
     "OpenAI countersues Apple for stealing trade secrets",
     "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
     "French actor Gerard Depardieu to stand trial for alleged 2018 rape",
     "OPEC blames EU for breakdown of COP31 climate talks",
-    "North Korea expels Swiss diplomat in sanctions row",
-    "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage"
+    "North Korea expels Swiss diplomat in sanctions row"
   ]
 }

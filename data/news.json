@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-01T01:57:17.000803+00:00",
+  "updated": "2026-12-02T02:19:45.078286+00:00",
   "hero": {
-    "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-11-30T23:06:40+00:00",
+    "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+    "source": "AP News",
+    "published_at": "2026-12-01T22:49:00+00:00",
     "summary": "",
-    "category": "resources",
-    "score": 7.56
+    "category": "tech",
+    "score": 5.707
   },
   "items": [
     {
-      "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1N3ck82cVZJTDlLbndKdDdpZDdnX2V0QUxZaURSa0ZtejZiNlR5UF9Jck01cWlxMWJyX285TTFOYU5LWk95TTB1MGh6LWkzUG9UeUZPX2hGRWpQUnFQazJGS0NMc0R3Nm5vNmhwcTJXVldzWU12R1A5dzVLU1dza3dpNzVpT0p1NzJOWGs2bE40Y1hqTEI3ZHNHSElBQTY1VkUw?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-01T00:23:00+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 6.667
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-12-01T17:47:29+00:00",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "category": "conflicts",
+      "score": 5.678
     },
     {
-      "title": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+      "title": "Soldier killed during Hezbollah supporters' protests as Lebanon Cabinet decides on weapons case",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2pkQ2FkbXJlY1o4VW1mTVNpT2ZZU0JhN3NWM2U3NllmeTlZMS14SlZtdWFKYVhPbTVjZzBnSlUwTnNtTnlrVzVzN1l0R0pIb0luOFA0bWcyZnNyNXVtczl5dXgycXdXRl9hQnRQZFhxRmlsOE9ES3RIMTI2ZDBLcUpFYk53dnVzQW1VUDB0dC1iVEdXeFBScWFMNjZxNE9xTnBRY1plR04zMWZ0Y0E?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-01T21:38:00+00:00",
+      "summary": "",
+      "category": "conflicts",
+      "score": 5.432
+    },
+    {
+      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
       "source": "Reuters",
-      "published_at": "2026-11-30T22:46:48+00:00",
+      "published_at": "2026-12-01T21:02:11+00:00",
       "summary": "",
       "category": "tech",
-      "score": 6.581
+      "score": 5.299
     },
     {
-      "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "summary": "Iranian Navy Commander Shahram Irani says Tehran will \"soon\" take new actions at sea to counter the US naval blockade.",
-      "category": "conflicts",
-      "score": 5.176
-    },
-    {
-      "title": "Board of Peace officials brief Trump and UN on Gaza developments",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeF9WWlF0ZldYVml0UDBMUzlCaVMtRkZVbUtGaUdNWGxGcGtfY2ZKVWVXSkRwWXNLd2VJb1I5U0tHZS1UTzRacDlJUHJrZTNMQ0k1WDlpTml6RDJmV0tTU3dWMFU3RkgtdjlHS09sNEp3V1RmOVRTQ0g1cHBlcmZBdlh1Vi1zS3M4RlFjTUI1cXNwU1lCbXVZV2pPNUJ2OXAtc2NUNw?oc=5",
-      "source": "AP News",
-      "published_at": "2026-11-30T22:45:00+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 4.817
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "source": "NASA",
+      "published_at": "2026-12-01T20:00:48+00:00",
+      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "category": "science",
+      "score": 4.187
     }
   ],
   "hero_history": [
+    "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
     "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
     "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
     "Oil OPEC Production",
     "Israeli leadership rivals to hold critical talks to break election deadlock",
     "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "Iraq in talks with OPEC for higher oil production ceiling, minister says",
-    "OpenAI countersues Apple for stealing trade secrets",
-    "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say"
+    "OpenAI countersues Apple for stealing trade secrets"
   ]
 }

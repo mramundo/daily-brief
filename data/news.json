@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-02T02:19:45.078286+00:00",
+  "updated": "2026-12-03T07:11:25.280530+00:00",
   "hero": {
-    "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
-    "source": "AP News",
-    "published_at": "2026-12-01T22:49:00+00:00",
+    "title": "Anthropic, others support US post-quantum encryption guidance",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-12-03T04:07:00+00:00",
     "summary": "",
     "category": "tech",
-    "score": 5.707
+    "score": 6.609
   },
   "items": [
     {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published_at": "2026-12-01T17:47:29+00:00",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "category": "conflicts",
-      "score": 5.678
-    },
-    {
-      "title": "Soldier killed during Hezbollah supporters' protests as Lebanon Cabinet decides on weapons case",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2pkQ2FkbXJlY1o4VW1mTVNpT2ZZU0JhN3NWM2U3NllmeTlZMS14SlZtdWFKYVhPbTVjZzBnSlUwTnNtTnlrVzVzN1l0R0pIb0luOFA0bWcyZnNyNXVtczl5dXgycXdXRl9hQnRQZFhxRmlsOE9ES3RIMTI2ZDBLcUpFYk53dnVzQW1VUDB0dC1iVEdXeFBScWFMNjZxNE9xTnBRY1plR04zMWZ0Y0E?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-01T21:38:00+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 5.432
-    },
-    {
-      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-01T21:02:11+00:00",
-      "summary": "",
+      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "published_at": "2026-12-03T05:14:35+00:00",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
       "category": "tech",
-      "score": 5.299
+      "score": 5.482
     },
     {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "source": "NASA",
-      "published_at": "2026-12-01T20:00:48+00:00",
-      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-12-03T07:01:13+00:00",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
       "category": "science",
-      "score": 4.187
+      "score": 5.029
+    },
+    {
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-12-03T00:15:42+00:00",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "category": "conflicts",
+      "score": 4.899
+    },
+    {
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-12-03T00:01:49+00:00",
+      "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "category": "science",
+      "score": 4.859
     }
   ],
   "hero_history": [
+    "Anthropic, others support US post-quantum encryption guidance",
     "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
     "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
     "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
     "Oil OPEC Production",
     "Israeli leadership rivals to hold critical talks to break election deadlock",
     "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "Iraq in talks with OPEC for higher oil production ceiling, minister says",
-    "OpenAI countersues Apple for stealing trade secrets"
+    "Iraq in talks with OPEC for higher oil production ceiling, minister says"
   ]
 }

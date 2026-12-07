@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-06T20:28:19.430431+00:00",
+  "updated": "2026-12-07T08:02:54.101345+00:00",
   "hero": {
-    "title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
-    "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
-    "source": "France 24",
-    "published_at": "2026-12-06T20:03:35+00:00",
-    "summary": "French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a decade. Both have elections next year, so",
-    "category": "politics",
-    "score": 7.1
+    "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-12-07T01:29:51+00:00",
+    "summary": "",
+    "category": "conflicts",
+    "score": 6.704
   },
   "items": [
     {
-      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-06T15:07:29+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 7.049
-    },
-    {
-      "title": "Gambian president wins third term in tight election",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-12-06T18:53:33+00:00",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "category": "politics",
-      "score": 5.691
+      "published_at": "2026-12-07T07:41:57+00:00",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "category": "conflicts",
+      "score": 5.638
     },
     {
-      "title": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-06T17:07:38+00:00",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-07T02:14:00+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.55
+      "score": 5.475
     },
     {
-      "title": "Blanche says US is investigating Nvidia 'because of who they are'",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
+      "title": "Shares slip in Asia, Nvidia reporting deadline looms",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-06T14:48:32+00:00",
+      "published_at": "2026-12-07T06:58:48+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.348
+      "score": 5.266
+    },
+    {
+      "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-07T05:01:00+00:00",
+      "summary": "",
+      "category": "finance",
+      "score": 4.421
     }
   ],
   "hero_history": [
+    "Israeli military kills chief of Hamas' armed wing in Gaza strike",
     "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
     "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
     "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
     "Keep AI under human control or risk extinction, Anthropic investor warns",
     "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
     "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
-    "Anthropic, others support US post-quantum encryption guidance",
-    "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy"
+    "Anthropic, others support US post-quantum encryption guidance"
   ]
 }

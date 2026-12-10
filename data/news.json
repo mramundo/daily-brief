@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-10T02:57:53.651658+00:00",
+  "updated": "2026-12-10T22:35:55.371871+00:00",
   "hero": {
-    "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-12-10T01:41:14+00:00",
+    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+    "source": "AP News",
+    "published_at": "2026-12-10T22:13:00+00:00",
     "summary": "",
-    "category": "tech",
-    "score": 7.308
+    "category": "politics",
+    "score": 12.142
   },
   "items": [
     {
-      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-10T01:30:03+00:00",
+      "published_at": "2026-12-10T20:10:31+00:00",
       "summary": "",
       "category": "tech",
-      "score": 6.215
+      "score": 6.967
     },
     {
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "published_at": "2026-12-10T00:27:23+00:00",
-      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "category": "science",
-      "score": 5.899
+      "title": "Nvidia CEO Jensen Huang apologizes for using poor judgment and outlines new chip sale safeguards",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-10T22:04:00+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 6.461
     },
     {
-      "title": "Russian strike on shopping centre in northern Ukraine kills one, injures more than 30",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnJuUldPTmFkZTNpbzRydVY2aGthUF9vSmJwTEtuY2J3RzJwb2N5R3k5VXllakZnZmlTeWJqZEs1YU0zbzdZUXF4TVk3SFluS3hOV0Fycm1ZY3lmXy1LSTk1YTNFbzZnalo0Q2dueFlsN2RGa21VSmt1ci1UTmQwbXFXTnFrYkZzUEpRVlRrY1NLS1d2REVuT18teWpheF9haUlJeVE4VzVOeC1NNjh2MmlpanJBbUx0VnhiSg?oc=5",
+      "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+      "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+      "source": "France 24",
+      "published_at": "2026-12-10T20:54:44+00:00",
+      "summary": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu. Fifty-eight lawmakers voted in favour and 50 against Eisenkot's government, with 12 lawmake",
+      "category": "politics",
+      "score": 5.891
+    },
+    {
+      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-09T23:34:58+00:00",
+      "published_at": "2026-12-10T15:24:50+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 5.738
-    },
-    {
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-10T02:27:33+00:00",
-      "summary": "",
-      "category": "finance",
-      "score": 4.912
+      "score": 5.713
     }
   ],
   "hero_history": [
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
     "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
     "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
     "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
     "NASA’s Roman Space Telescope First Images Revealed",
     "Israeli military kills chief of Hamas' armed wing in Gaza strike",
     "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
-    "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-    "China-linked hackers behind AI-powered breaches at US agencies, NYT reports"
+    "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says"
   ]
 }

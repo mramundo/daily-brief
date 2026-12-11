@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-10T22:35:55.371871+00:00",
+  "updated": "2026-12-11T15:00:19.292097+00:00",
   "hero": {
-    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
-    "source": "AP News",
-    "published_at": "2026-12-10T22:13:00+00:00",
-    "summary": "",
-    "category": "politics",
-    "score": 12.142
+    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Tech",
+    "published_at": "2026-12-11T11:15:53+00:00",
+    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "category": "tech",
+    "score": 5.935
   },
   "items": [
     {
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "title": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUF0bUpGTVpCUVNwNFk4eUhUT283NjJPUmVobGZoTXFOZktMalhLSTVrS3RyUHpuU2JBWG9tUzNqT2xsVTNaOUl0bTFIWUhlNmR6NVVmdHlWeXNsNTNCcm5fbWhsZld2TFV5YUJya1ZYZnVDN2xfWWYyXzVXVVFZVXhOUUdGQUhUWHBuTnpidmp4MEZuYWdxR0lGYmlQek95UWZwMHk0emxIVnlOUDd3V1NEeTU1Ym1hWHBuak8tU3ZUTVBBcGRBUm54UlozQ1FEYjlJYURIcV9wSGhG?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-10T20:10:31+00:00",
+      "published_at": "2026-12-11T12:14:57+00:00",
+      "summary": "",
+      "category": "resources",
+      "score": 5.89
+    },
+    {
+      "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-11T12:13:32+00:00",
+      "summary": "",
+      "category": "finance",
+      "score": 5.538
+    },
+    {
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-11T10:26:04+00:00",
       "summary": "",
       "category": "tech",
-      "score": 6.967
+      "score": 5.461
     },
     {
-      "title": "Nvidia CEO Jensen Huang apologizes for using poor judgment and outlines new chip sale safeguards",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-10T22:04:00+00:00",
+      "title": "BTV Explores: Gold, Silver & Critical Minerals - 8 Companies to Watch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2ozUlVQZ2ZQLTd3TkdVX2ozZ25hU3VGeWhvY0lsTU9hcm5Vd19QNEVYd1NUNjZwcnBvNmlJa2wtcDVtZkx1ZUx6ckNvUng3Wmh0Y0U0a1BXbjNRV0NzeGRzN2I1WUtEejVOeWpTT1BLT2lId1hHb0gxcXktbEdDdHlfWW9BbEZEb2c?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published_at": "2026-12-11T13:14:00+00:00",
       "summary": "",
-      "category": "tech",
-      "score": 6.461
-    },
-    {
-      "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-      "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-      "source": "France 24",
-      "published_at": "2026-12-10T20:54:44+00:00",
-      "summary": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu. Fifty-eight lawmakers voted in favour and 50 against Eisenkot's government, with 12 lawmake",
-      "category": "politics",
-      "score": 5.891
-    },
-    {
-      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-10T15:24:50+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 5.713
+      "category": "resources",
+      "score": 5.011
     }
   ],
   "hero_history": [
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
     "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
     "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
     "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
     "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
     "NASA’s Roman Space Telescope First Images Revealed",
     "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-    "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
-    "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says"
+    "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?"
   ]
 }

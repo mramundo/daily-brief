@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-12T09:30:16.569147+00:00",
+  "updated": "2026-12-13T04:21:47.856268+00:00",
   "hero": {
-    "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-    "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published_at": "2026-12-12T06:59:50+00:00",
-    "summary": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
-    "category": "conflicts",
-    "score": 5.901
+    "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+    "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "published_at": "2026-12-13T02:01:00+00:00",
+    "summary": "Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tuesday after the G20 summit in Miami. Russia's Vladimir Putin is expected to join G20 talks virtually.",
+    "category": "politics",
+    "score": 5.092
   },
   "items": [
     {
-      "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-12T05:39:11+00:00",
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-12T21:35:21+00:00",
+      "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
+      "category": "conflicts",
+      "score": 4.94
+    },
+    {
+      "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027?",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVNPeEJXYTFnUU1WRW1PNTUzS1VncTFSdmhxOXVnR2xMSDNDSjVFVzFWOHRDODAwS2FTRFBQUGhqQTdMZDJ5UlBfTlkyTGlPLV9la3RxNkZzZExZbVVLbENHVkpWUm9rQzZKa0l0N2YtRGJtelBoc2RhVEZmQUtVc2hhSmpMRUphREwwX2dDSEw3QVJEWVh0RTIzRGxuSVF2ZnlQdGNHMA?oc=5",
+      "source": "Nasdaq",
+      "published_at": "2026-12-13T02:57:00+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 4.36
+    },
+    {
+      "title": "Gaza doctors say saved baby from womb of mother killed in Israeli strike",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUE9QZEc5bVJUT3U1eGhzSmN1SjVSQ3hORmdyd3RoR3h3WTlIU0sxTEM5TFQ2ZDVSLVRvcGtEUTY3X1ZMaDc0S0YyYW1Oc0ZjVXN2RjFFLWFRWnVYbndHVnVpazZ5WjJDS3lNOVRCY0Q1cmt1MHZ1alg4YVNQeEg3c2dnRnR2SHN6SGdEWg?oc=5",
+      "source": "AFP.com",
+      "published_at": "2026-12-12T22:02:12+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 5.296
+      "score": 4.145
     },
     {
-      "title": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-12T04:55:00+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 5.184
-    },
-    {
-      "title": "OpenAI sets up first mainland China subsidiary",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+      "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-12T03:13:23+00:00",
+      "published_at": "2026-12-13T03:10:58+00:00",
       "summary": "",
-      "category": "tech",
-      "score": 5.085
-    },
-    {
-      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
-      "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
-      "source": "France 24",
-      "published_at": "2026-12-12T09:25:36+00:00",
-      "summary": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU",
       "category": "politics",
-      "score": 4.1
+      "score": 4.094
     }
   ],
   "hero_history": [
+    "G20 summit: US downplays expectations for Trump-Xi dinner",
     "Palestinian basketball player Musa killed in Israeli attack on Gaza",
     "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
     "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
     "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
     "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
     "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-    "NASA’s Roman Space Telescope First Images Revealed",
-    "Israeli military kills chief of Hamas' armed wing in Gaza strike"
+    "NASA’s Roman Space Telescope First Images Revealed"
   ]
 }

@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-16T08:30:39.152650+00:00",
+  "updated": "2026-12-16T21:01:00.402927+00:00",
   "hero": {
-    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
-    "source": "AP News",
-    "published_at": "2026-12-16T06:33:00+00:00",
-    "summary": "",
+    "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+    "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published_at": "2026-12-16T20:04:59+00:00",
+    "summary": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
     "category": "conflicts",
-    "score": 7.871
+    "score": 7.165
   },
   "items": [
     {
-      "title": "UK inflation rate remains at 3.6%",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "2026-12-16T08:13:47+00:00",
-      "summary": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
-      "category": "finance",
-      "score": 6.83
-    },
-    {
-      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-16T04:35:24+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 6.546
-    },
-    {
-      "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-      "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
       "source": "Al Jazeera",
-      "published_at": "2026-12-16T07:52:47+00:00",
-      "summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "published_at": "2026-12-16T20:08:52+00:00",
+      "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
       "category": "conflicts",
-      "score": 6.381
+      "score": 5.416
     },
     {
-      "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
+      "title": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+      "source": "France 24",
+      "published_at": "2026-12-16T20:34:51+00:00",
+      "summary": "Did Donald Trump really tell Emmanuel Macron he had “absolutely no respect” for him at the G20 summit? A viral video purports to show the US president insulting his French counterpart, with some posts claiming he endorsed Marine Le Pen for 2027. While Trump did express his lack o",
+      "category": "politics",
+      "score": 5.194
+    },
+    {
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-16T05:04:06+00:00",
+      "published_at": "2026-12-16T19:52:28+00:00",
       "summary": "",
       "category": "tech",
-      "score": 6.167
+      "score": 4.784
+    },
+    {
+      "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-16T18:34:00+00:00",
+      "summary": "",
+      "category": "finance",
+      "score": 4.53
     }
   ],
   "hero_history": [
+    "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
     "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
     "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
     "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
     "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Production Quota Amid War",
     "G20 summit: US downplays expectations for Trump-Xi dinner",
     "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
   ]
 }

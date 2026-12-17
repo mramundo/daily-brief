@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-17T12:58:39.980441+00:00",
+  "updated": "2026-12-17T22:01:09.323511+00:00",
   "hero": {
-    "title": "Music labels seek to overturn OpenAI's landmark court win in India",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-12-17T11:47:50+00:00",
-    "summary": "",
-    "category": "tech",
-    "score": 6.289
+    "title": "US Congress overrides Trump's veto of Epstein files bill",
+    "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "published_at": "2026-12-17T19:15:00+00:00",
+    "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+    "category": "politics",
+    "score": 6.469
   },
   "items": [
     {
-      "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-17T09:38:17+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 6.069
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published_at": "2026-12-17T10:58:14+00:00",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "title": "Top French court sets stage for Le Pen appeal ruling before election",
+      "url": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
+      "source": "France 24",
+      "published_at": "2026-12-17T15:47:29+00:00",
+      "summary": "France's highest court on Wednesday dismissed the constitutional challenges brought in far-right leader Marine Le Pen's embezzlement case, paving the way ‌for it to rule on her appeal before the country's two-round presidential ⁠election in 2027. Polls show Le Pen leading the rac",
       "category": "politics",
-      "score": 5.262
+      "score": 4.876
     },
     {
-      "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-17T10:09:47+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 5.099
+      "title": "Northern Coalsack Nebula",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "source": "NASA",
+      "published_at": "2026-12-17T17:13:58+00:00",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentra",
+      "category": "science",
+      "score": 4.462
     },
     {
-      "title": "Gold gains as dollar weakens; Fed rate concerns linger",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-17T11:24:35+00:00",
-      "summary": "",
-      "category": "finance",
-      "score": 4.993
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "source": "NASA",
+      "published_at": "2026-12-17T16:52:46+00:00",
+      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an en",
+      "category": "science",
+      "score": 4.397
+    },
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "published_at": "2026-12-17T21:20:29+00:00",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "category": "tech",
+      "score": 4.389
     }
   ],
   "hero_history": [
+    "US Congress overrides Trump's veto of Epstein files bill",
     "Music labels seek to overturn OpenAI's landmark court win in India",
     "California police nab more than $200 million in stolen Nvidia chips",
     "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
     "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
     "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
     "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
-    "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Production Quota Amid War",
-    "G20 summit: US downplays expectations for Trump-Xi dinner"
+    "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Production Quota Amid War"
   ]
 }

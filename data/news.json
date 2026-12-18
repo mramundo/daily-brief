@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-17T22:01:09.323511+00:00",
+  "updated": "2026-12-18T05:17:12.661936+00:00",
   "hero": {
-    "title": "US Congress overrides Trump's veto of Epstein files bill",
-    "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
-    "source": "Deutsche Welle",
-    "published_at": "2026-12-17T19:15:00+00:00",
-    "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
-    "category": "politics",
-    "score": 6.469
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "source": "NASA",
+    "published_at": "2026-12-17T22:05:52+00:00",
+    "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year scie",
+    "category": "science",
+    "score": 4.037
   },
   "items": [
     {
-      "title": "Top French court sets stage for Le Pen appeal ruling before election",
-      "url": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
-      "source": "France 24",
-      "published_at": "2026-12-17T15:47:29+00:00",
-      "summary": "France's highest court on Wednesday dismissed the constitutional challenges brought in far-right leader Marine Le Pen's embezzlement case, paving the way ‌for it to rule on her appeal before the country's two-round presidential ⁠election in 2027. Polls show Le Pen leading the rac",
+      "title": "Europe’s far-right movements are gaining power. Can they work together?",
+      "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-18T05:06:11+00:00",
+      "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
       "category": "politics",
-      "score": 4.876
+      "score": 3.747
     },
     {
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
       "source": "NASA",
-      "published_at": "2026-12-17T17:13:58+00:00",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentra",
+      "published_at": "2026-12-17T23:11:51+00:00",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, h",
       "category": "science",
-      "score": 4.462
+      "score": 3.698
     },
     {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "source": "NASA",
-      "published_at": "2026-12-17T16:52:46+00:00",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an en",
-      "category": "science",
-      "score": 4.397
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "published_at": "2026-12-18T03:17:44+00:00",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "category": "tech",
+      "score": 3.562
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Tech",
-      "published_at": "2026-12-17T21:20:29+00:00",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "published_at": "2026-12-17T23:22:33+00:00",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "category": "tech",
-      "score": 4.389
+      "score": 3.529
     }
   ],
   "hero_history": [
+    "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
     "US Congress overrides Trump's veto of Epstein files bill",
     "Music labels seek to overturn OpenAI's landmark court win in India",
     "California police nab more than $200 million in stolen Nvidia chips",
     "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
     "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
     "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-    "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
-    "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Production Quota Amid War"
+    "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout"
   ]
 }

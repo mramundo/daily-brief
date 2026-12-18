@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-18T12:40:29.158361+00:00",
+  "updated": "2026-12-18T21:56:51.869865+00:00",
   "hero": {
-    "title": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-    "url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-    "source": "France 24",
-    "published_at": "2026-12-18T11:15:55+00:00",
-    "summary": "The Republican-controlled Congress on Thursday quickly overrode President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington. The r",
-    "category": "politics",
-    "score": 5.108
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published_at": "2026-12-18T21:45:15+00:00",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "category": "conflicts",
+    "score": 7.795
   },
   "items": [
     {
-      "title": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news",
+      "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-18T20:50:42+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 6.31
+    },
+    {
+      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-18T16:18:40+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 5.223
+    },
+    {
+      "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
       "source": "AP News",
-      "published_at": "2026-12-18T12:23:00+00:00",
+      "published_at": "2026-12-18T19:24:00+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 4.956
+      "score": 5.156
     },
     {
-      "title": "Anthropic offers $100m in grants to test AI-generated biology",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
-      "source": "BBC World",
-      "published_at": "2026-12-18T07:06:04+00:00",
-      "summary": "Anthropic offers $100m in grants to test AI-generated biology BBC",
-      "category": "tech",
-      "score": 4.818
-    },
-    {
-      "title": "RETRANSMISSION: White Gold Corp. and W2 Critical Minerals Corp. Announce Completion of Spin-Out and Commencement of Trading of W2 Shares",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYUhmU3JwRTZ2RTRLSWxrNWdyZWVjMURiRlVibmdzcDVwcU9ka0MxbmZzNmRNaW5OZThVdmVKTTRuVXJwbEFSb2lENF90Sm1CVW52aU5kdFRhTVY5UGVQTTNfbWp2OG8tSVlfbnJGN1d3R2V5aGpyNHAybzhMUHJLYnBaT3NGVTlQaEptWlE1cUhVN2I3VERQVXlONXFkRnR2NnZtaThEc1ZvM1dTZ1JmQjNoaFV4aEZidXpjWFpYVW50S2gwaE50MUJ3S1lLVTNaZ1UwTURVcDhOM2xnbXdqTl94RXJ5aW1HZ0N2UmY0c2ZnZXk3N0o4N0hwLXVreHZqVk9KUnpEbFNoQQ?oc=5",
-      "source": "TMX Newsfile",
-      "published_at": "2026-12-18T12:00:00+00:00",
+      "title": "University of Utah awarded $5 million PROSPECT Prize to strengthen critical minerals workforce | Newswise",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGJrUDdmekVMSkgtTUxCZU9MVUFJQ055TDRXTVl6UXpFdDNURV9qbWVldnBHWWpVUWpiY0pGQmdqLVBjU0lQYktoQ01WblJWbnZma2xaQjBtdm5UT01UZHVGNlQ1akRmNGFpblI2MDM0R2EwSW9pRGJRR1hQYzBRSnJSQ1dZbjdBZ1JabW9fYXp3aW5TWWszd192ai1zeFJyT3FTZWttVzJUY2JxSDVROVpZNUVqSzVrZ1RsOEhKOWhYOF9meUHSAcYBQVVfeXFMT2hia1A3ZnpFTEpILU1MQmVPTFVBSUNOeUw0V01ZelF6RXQzVEVfam1lZXZwR1lqVVFqYmNKRkJnai1QY1NJUGJLaENNVm5SVm52ZmtsWkIwbXZuVE9NVGR1RjZUNWpEZjRhaW5SNjAzNEdhMElvaURiUUdYUGMwUUpyUkNXWW43QWdSWm1vX2F6d2luU1lrM3dfdmotc3hSck9xU2VrbVcyVGNicUg1UTlaWTVFaks1a2dUbDhISjloWDhfZnlB?oc=5",
+      "source": "Newswise",
+      "published_at": "2026-12-18T19:55:00+00:00",
       "summary": "",
       "category": "resources",
-      "score": 4.496
-    },
-    {
-      "title": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnVlN1NqY0E5N1F2ZkpDQ19IYWxMdVFpTmNXRmJwMGpjWkt5c3dOTDRRWUZubGdKUURScmRlMi0zNlI4b3ZfTXk2MjMzQWJEUTJ1WVNNMDRwSlZUanhXVWplT3pvd0ROUnVhSGVzdXMxZ2lmMFJmbGV1Qk1PRVpxYlZlc3JFOVdHUHk2VEh3bHNNMzdNVk5oUExyT3pXZnhtbDNHajBCMlY4UE9ZMy1kQkF6b0NMMXdqSGc4a1Z4Q1JhM0ZK?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-18T09:33:15+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 4.405
+      "score": 4.578
     }
   ],
   "hero_history": [
+    "Ukraine strikes Russian bridge to Crimea, Russia says",
     "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
     "US Congress overrides Trump's veto of Epstein files bill",
     "Music labels seek to overturn OpenAI's landmark court win in India",
     "California police nab more than $200 million in stolen Nvidia chips",
     "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-    "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
-    "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say"
+    "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap"
   ]
 }

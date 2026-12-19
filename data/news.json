@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-18T21:56:51.869865+00:00",
+  "updated": "2026-12-19T05:06:40.613892+00:00",
   "hero": {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published_at": "2026-12-18T21:45:15+00:00",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "category": "conflicts",
-    "score": 7.795
+    "title": "Anthropic expands Claude safeguards on AI research",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-12-19T03:28:00+00:00",
+    "summary": "",
+    "category": "tech",
+    "score": 10.175
   },
   "items": [
     {
-      "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-18T20:50:42+00:00",
+      "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlueDBEajVqNXpFdkJ3d0dJVHpmWXlZMm4wSnJSOVpRYVpPX2ZyanNUTFJBUFgydnpBSmxPTUp6UENKWGpnc1FtaE9vMVN3bG9oUzExODFRNXpvZHpndkRuTlRjMU8tZWdQdEphU1pmTW5qZ19QZXNzaGUycldkZmVTcDhQazA4cnliOGhVRERvQnQ1dWpBMndwR25sNENMNUFFbm11YjBpRU5DMy1kZENxMWVXQQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-18T23:46:10+00:00",
       "summary": "",
       "category": "tech",
-      "score": 6.31
+      "score": 5.413
     },
     {
-      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-18T16:18:40+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 5.223
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "source": "NASA",
+      "published_at": "2026-12-18T23:22:21+00:00",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement",
+      "category": "science",
+      "score": 4.288
     },
     {
       "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
@@ -35,26 +35,26 @@
       "published_at": "2026-12-18T19:24:00+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 5.156
+      "score": 3.825
     },
     {
-      "title": "University of Utah awarded $5 million PROSPECT Prize to strengthen critical minerals workforce | Newswise",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGJrUDdmekVMSkgtTUxCZU9MVUFJQ055TDRXTVl6UXpFdDNURV9qbWVldnBHWWpVUWpiY0pGQmdqLVBjU0lQYktoQ01WblJWbnZma2xaQjBtdm5UT01UZHVGNlQ1akRmNGFpblI2MDM0R2EwSW9pRGJRR1hQYzBRSnJSQ1dZbjdBZ1JabW9fYXp3aW5TWWszd192ai1zeFJyT3FTZWttVzJUY2JxSDVROVpZNUVqSzVrZ1RsOEhKOWhYOF9meUHSAcYBQVVfeXFMT2hia1A3ZnpFTEpILU1MQmVPTFVBSUNOeUw0V01ZelF6RXQzVEVfam1lZXZwR1lqVVFqYmNKRkJnai1QY1NJUGJLaENNVm5SVm52ZmtsWkIwbXZuVE9NVGR1RjZUNWpEZjRhaW5SNjAzNEdhMElvaURiUUdYUGMwUUpyUkNXWW43QWdSWm1vX2F6d2luU1lrM3dfdmotc3hSck9xU2VrbVcyVGNicUg1UTlaWTVFaks1a2dUbDhISjloWDhfZnlB?oc=5",
-      "source": "Newswise",
-      "published_at": "2026-12-18T19:55:00+00:00",
+      "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T02:15:49+00:00",
       "summary": "",
-      "category": "resources",
-      "score": 4.578
+      "category": "conflicts",
+      "score": 3.819
     }
   ],
   "hero_history": [
+    "Anthropic expands Claude safeguards on AI research",
     "Ukraine strikes Russian bridge to Crimea, Russia says",
     "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
     "US Congress overrides Trump's veto of Epstein files bill",
     "Music labels seek to overturn OpenAI's landmark court win in India",
     "California police nab more than $200 million in stolen Nvidia chips",
-    "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-    "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap"
+    "Pope Leo raises concern over Gaza, West Bank in call with Israeli president"
   ]
 }

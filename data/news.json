@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-19T17:00:15.787091+00:00",
+  "updated": "2026-12-19T21:14:53.187668+00:00",
   "hero": {
-    "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o?oc=5",
-    "source": "AP News",
-    "published_at": "2026-12-19T12:13:00+00:00",
-    "summary": "",
-    "category": "conflicts",
-    "score": 5.412
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-19T20:05:57+00:00",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "category": "tech",
+    "score": 4.912
   },
   "items": [
     {
-      "title": "Anthropic boosting safeguards for using Claude in AI research",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHNWYXJhR3EwaXhxSWQwRmdaZkJHclE2cGZVLUIwbXpnRGsyU0JDT1VOWkhYVnlULUFCX0FOMVZHdk91NFFHODVnYkRqd2FrM2g0V3hteDVYMDRnVnJxd0xBRTBETkpjLXlKT1BOYTI1ci05elhzYU5IWmY2UW1HYkx5QzZWS28zdVFxOWJYOGtfalpNNHBB?oc=5",
-      "source": "Seeking Alpha",
-      "published_at": "2026-12-19T15:53:29+00:00",
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T05:19:09+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.879
-    },
-    {
-      "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-19T14:04:00+00:00",
-      "summary": "",
-      "category": "politics",
-      "score": 4.871
-    },
-    {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
-      "source": "The Decoder",
-      "published_at": "2026-12-19T14:30:32+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 4.862
+      "score": 4.433
     },
     {
       "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-19T15:41:48+00:00",
+      "published_at": "2026-12-19T18:13:58+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 4.751
+      "score": 4.424
+    },
+    {
+      "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T16:38:36+00:00",
+      "summary": "",
+      "category": "conflicts",
+      "score": 4.141
+    },
+    {
+      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-19T19:44:00+00:00",
+      "summary": "",
+      "category": "politics",
+      "score": 4.037
     }
   ],
   "hero_history": [
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
     "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
     "Anthropic expands Claude safeguards on AI research",
     "Ukraine strikes Russian bridge to Crimea, Russia says",
     "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "US Congress overrides Trump's veto of Epstein files bill",
-    "Music labels seek to overturn OpenAI's landmark court win in India"
+    "US Congress overrides Trump's veto of Epstein files bill"
   ]
 }

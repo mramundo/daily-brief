@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-19T11:59:39.407370+00:00",
+  "updated": "2026-12-19T17:00:15.787091+00:00",
   "hero": {
-    "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3UxME5FLW5ZRUE2dmtNVXFMdXpXQnBJSkFfTnBVck9iZll6cjhsWF96aG9QVThOb0hZc2lkWGNaRk9Rb1QyN3RDTjRFSzR0ZXlsYlRaNnRBWmw4Z284ZTJmMktzcmlTdTdtU1lSR256T3FMNHp6bnJRN1pJZW9qT2NDM2NIUkk5UWhnTkdpSGFjN3NOU0lsaWEyM1RVWFV4Ylk0?oc=5",
+    "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o?oc=5",
     "source": "AP News",
-    "published_at": "2026-12-19T05:45:18+00:00",
+    "published_at": "2026-12-19T12:13:00+00:00",
     "summary": "",
-    "category": "tech",
-    "score": 5.792
+    "category": "conflicts",
+    "score": 5.412
   },
   "items": [
     {
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-19T08:53:59+00:00",
-      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-      "category": "conflicts",
-      "score": 5.759
-    },
-    {
-      "title": "Anthropic expands Claude safeguards on AI research",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-19T05:19:09+00:00",
+      "title": "Anthropic boosting safeguards for using Claude in AI research",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHNWYXJhR3EwaXhxSWQwRmdaZkJHclE2cGZVLUIwbXpnRGsyU0JDT1VOWkhYVnlULUFCX0FOMVZHdk91NFFHODVnYkRqd2FrM2g0V3hteDVYMDRnVnJxd0xBRTBETkpjLXlKT1BOYTI1ci05elhzYU5IWmY2UW1HYkx5QzZWS28zdVFxOWJYOGtfalpNNHBB?oc=5",
+      "source": "Seeking Alpha",
+      "published_at": "2026-12-19T15:53:29+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.538
+      "score": 4.879
     },
     {
-      "title": "Proposed $7bn US weapons deal for Israel: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-19T11:03:33+00:00",
-      "summary": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
-      "category": "politics",
-      "score": 4.101
-    },
-    {
-      "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TdVBqcElLamx2djRXaHlRVWQzaW5zOS1KZDAxS3N2YVhwdXBFWWJncWhfd3pYS3FxLTdSR3A2bldqMWY1X3RNdmxaSk15YXd3bTB1NGNoWnRwckpPNXUxRFlSQWx0d01TdnV3MG1DUHh3Rlpt?oc=5",
+      "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
       "source": "AP News",
-      "published_at": "2026-12-19T09:01:00+00:00",
+      "published_at": "2026-12-19T14:04:00+00:00",
+      "summary": "",
+      "category": "politics",
+      "score": 4.871
+    },
+    {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
+      "source": "The Decoder",
+      "published_at": "2026-12-19T14:30:32+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 4.862
+    },
+    {
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-19T15:41:48+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 3.798
+      "score": 4.751
     }
   ],
   "hero_history": [
+    "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
     "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
     "Anthropic expands Claude safeguards on AI research",
     "Ukraine strikes Russian bridge to Crimea, Russia says",
     "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
     "US Congress overrides Trump's veto of Epstein files bill",
-    "Music labels seek to overturn OpenAI's landmark court win in India",
-    "California police nab more than $200 million in stolen Nvidia chips"
+    "Music labels seek to overturn OpenAI's landmark court win in India"
   ]
 }

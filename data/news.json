@@ -1,23 +1,41 @@
 {
-  "updated": "2026-12-20T17:18:24.977397+00:00",
+  "updated": "2026-12-20T21:33:58.379732+00:00",
   "hero": {
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "source": "The Verge",
-    "published_at": "2026-12-20T11:59:15+00:00",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fiel",
+    "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+    "source": "AP News",
+    "published_at": "2026-12-20T19:53:00+00:00",
+    "summary": "",
     "category": "tech",
-    "score": 5.475
+    "score": 7.963
   },
   "items": [
     {
-      "title": "OpenAI faces harsher demands from lenders, FT reports",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-20T12:04:20+00:00",
+      "title": "Senate passes AI chip export controls amid Nvidia scandal",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDdOZG5PWWVaQmN2amtQVG5hajhoZGF0bmZfRUUtX3JIb1FxZTZBRXBFNXNNaDVNOEFfUzBRY29PR005RGlzV1RfR0ozSi1ILWZLcFMzZVE0anpPSUtyem40ZzRURUJ3cjhuRGhwbWV3QjU5UkFHc0NPYWZaLThRWg?oc=5",
+      "source": "Quartz",
+      "published_at": "2026-12-20T21:31:02+00:00",
       "summary": "",
       "category": "tech",
-      "score": 5.312
+      "score": 6.961
+    },
+    {
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-20T20:19:08+00:00",
+      "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "category": "politics",
+      "score": 4.048
+    },
+    {
+      "title": "China taps more copper concentrate from Russia even as total imports fall",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVZ6czBITzFtLXVNbmRZQUdTYjhQOU80eXpVdXlQQ0RpVzQxTGp1a1VLMEFtdUF2OWdhZGtDeW84bnByYmJfNXhPRllRcVowTUhIeGd4Zm51elJ2X1JSV2R4ekNWNHBIS3ItMDRSQ0c4SE1TRDdsWk9JVTJOSFRQSHNWZXJHWWZxZmRFTzJVdDdGMUF2dk9wcl9DMTFXZXhqMzk5dDNIUUs1a3ZhWkJMWFJReE42dkZTLU5Wdmt3?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-20T10:37:50+00:00",
+      "summary": "",
+      "category": "resources",
+      "score": 3.969
     },
     {
       "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
@@ -26,35 +44,17 @@
       "published_at": "2026-12-20T15:57:23+00:00",
       "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
       "category": "conflicts",
-      "score": 4.607
-    },
-    {
-      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-20T16:46:28+00:00",
-      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-      "category": "conflicts",
-      "score": 4.171
-    },
-    {
-      "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-      "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-      "source": "France 24",
-      "published_at": "2026-12-20T13:44:40+00:00",
-      "summary": "",
-      "category": "politics",
-      "score": 3.892
+      "score": 3.858
     }
   ],
   "hero_history": [
+    "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
     "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "Ukraine",
     "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
     "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-    "Anthropic expands Claude safeguards on AI research",
-    "Ukraine strikes Russian bridge to Crimea, Russia says"
+    "Anthropic expands Claude safeguards on AI research"
   ]
 }

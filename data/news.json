@@ -1,42 +1,15 @@
 {
-  "updated": "2026-12-20T12:09:14.505392+00:00",
+  "updated": "2026-12-20T17:18:24.977397+00:00",
   "hero": {
-    "title": "Ukraine",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoLUFxWVlhd0NHcHV5UjVHdVQtVjc0LUx3V08zeVNpdE5IS2Jtc3BFOUJnRktJVDdzczRIN1ZZaTNTbjd4?oc=5",
-    "source": "AP News",
-    "published_at": "2026-12-20T11:12:19+00:00",
-    "summary": "",
-    "category": "conflicts",
-    "score": 10.428
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge",
+    "published_at": "2026-12-20T11:59:15+00:00",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fiel",
+    "category": "tech",
+    "score": 5.475
   },
   "items": [
-    {
-      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-20T09:24:33+00:00",
-      "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-      "category": "conflicts",
-      "score": 5.843
-    },
-    {
-      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-20T06:43:00+00:00",
-      "summary": "",
-      "category": "politics",
-      "score": 5.675
-    },
-    {
-      "title": "India and Pakistan summon diplomats over border gunfire incident",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-20T10:17:48+00:00",
-      "summary": "",
-      "category": "politics",
-      "score": 5.095
-    },
     {
       "title": "OpenAI faces harsher demands from lenders, FT reports",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
@@ -44,17 +17,44 @@
       "published_at": "2026-12-20T12:04:20+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.285
+      "score": 5.312
+    },
+    {
+      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-20T15:57:23+00:00",
+      "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+      "category": "conflicts",
+      "score": 4.607
+    },
+    {
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-20T16:46:28+00:00",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "category": "conflicts",
+      "score": 4.171
+    },
+    {
+      "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+      "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+      "source": "France 24",
+      "published_at": "2026-12-20T13:44:40+00:00",
+      "summary": "",
+      "category": "politics",
+      "score": 3.892
     }
   ],
   "hero_history": [
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "Ukraine",
     "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
     "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
     "Anthropic expands Claude safeguards on AI research",
-    "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto"
+    "Ukraine strikes Russian bridge to Crimea, Russia says"
   ]
 }

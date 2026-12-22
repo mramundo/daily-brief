@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-21T15:11:11.390008+00:00",
+  "updated": "2026-12-22T00:31:07.185426+00:00",
   "hero": {
-    "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-12-21T13:51:23+00:00",
-    "summary": "",
-    "category": "tech",
-    "score": 9.428
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published_at": "2026-12-21T22:44:35+00:00",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "category": "conflicts",
+    "score": 4.899
   },
   "items": [
     {
-      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T14:25:06+00:00",
-      "summary": "",
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "category": "conflicts",
+      "score": 4.769
+    },
+    {
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-12-21T22:13:31+00:00",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "category": "science",
+      "score": 4.603
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "published_at": "2026-12-21T22:46:57+00:00",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "category": "tech",
-      "score": 7.275
+      "score": 4.2
     },
     {
-      "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:31:53+00:00",
-      "summary": "",
-      "category": "resources",
-      "score": 6.644
-    },
-    {
-      "title": "French foreign minister Barrot briefly enters Gaza",
-      "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
-      "source": "France 24",
-      "published_at": "2026-12-21T13:29:45+00:00",
-      "summary": "French Foreign Minister Jean-Noël Barrot has briefly entered the Gaza Strip in a visit he acknowledged was largely symbolic. It marked the first time in three years that the blockade imposed by the Israeli government has been lifted, a measure France has repeatedly condemned. Spe",
-      "category": "politics",
-      "score": 6.528
-    },
-    {
-      "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:18:25+00:00",
-      "summary": "",
-      "category": "finance",
-      "score": 5.75
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "source": "NASA",
+      "published_at": "2026-12-21T21:27:20+00:00",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wisem",
+      "category": "science",
+      "score": 4.195
     }
   ],
   "hero_history": [
+    "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
     "OpenAI halts experiment after AI agents pursue own goals including group wedding",
     "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
     "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "Ukraine",
     "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news"
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
   ]
 }

@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-22T00:31:07.185426+00:00",
+  "updated": "2026-12-22T13:56:56.537640+00:00",
   "hero": {
-    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published_at": "2026-12-21T22:44:35+00:00",
-    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
+    "source": "AP News",
+    "published_at": "2026-12-22T12:09:00+00:00",
+    "summary": "",
     "category": "conflicts",
-    "score": 4.899
+    "score": 9.476
   },
   "items": [
     {
-      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
-      "category": "conflicts",
-      "score": 4.769
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "published_at": "2026-12-21T22:13:31+00:00",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "category": "science",
-      "score": 4.603
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "published_at": "2026-12-21T22:46:57+00:00",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T09:57:19+00:00",
+      "summary": "",
       "category": "tech",
-      "score": 4.2
+      "score": 7.458
     },
     {
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "source": "NASA",
-      "published_at": "2026-12-21T21:27:20+00:00",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wisem",
-      "category": "science",
-      "score": 4.195
+      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T12:16:45+00:00",
+      "summary": "",
+      "category": "conflicts",
+      "score": 7.007
+    },
+    {
+      "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:19:44+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 5.964
+    },
+    {
+      "title": "Atlas Critical Minerals reports up to 97% rare earth extraction at Brazil project",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa2lsUzlONThDVlZ2bjVyaUlJeklkZjA2ZlBMR0Vac0R6QmpvZkNnWkM4SXhwRXBodVBIbW9BbXlBV0ItZm9yaEx6Vmdsc2xXT1VCREhaSDhjZ2Z5UjNyd24xeGc0cEpmOVlqbzhkZ0FYQ3RCbndoazhSNGk0NnJtN0V4SXlSYVY2NnhvbDJqTENNQXkwSm9kTWNDRndRWU5vWmlBNUhUSWdzUjJPWmNSZVpGQkUxdDIwRThyUWpfUUNvZC1pUGZsVFJiRlRibXZlTTdJ?oc=5",
+      "source": "Investing.com",
+      "published_at": "2026-12-22T12:57:23+00:00",
+      "summary": "",
+      "category": "resources",
+      "score": 5.737
     }
   ],
   "hero_history": [
+    "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
     "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
     "OpenAI halts experiment after AI agents pursue own goals including group wedding",
     "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
     "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "Ukraine",
-    "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+    "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes"
   ]
 }

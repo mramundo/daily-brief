@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-24T05:59:32.410383+00:00",
+  "updated": "2026-12-24T13:48:40.767417+00:00",
   "hero": {
-    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-12-24T05:08:11+00:00",
-    "summary": "",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Tech",
+    "published_at": "2026-12-24T12:32:00+00:00",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
     "category": "tech",
-    "score": 7.249
+    "score": 7.289
   },
   "items": [
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-23T22:40:26+00:00",
+      "published_at": "2026-12-24T09:43:55+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 6.503
+    },
+    {
+      "title": "Biggest supermoon of 2026 lights up night sky",
+      "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "published_at": "2026-12-24T11:17:16+00:00",
+      "summary": "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve.",
+      "category": "science",
+      "score": 5.895
+    },
+    {
+      "title": "US-China trade truce gives stocks Christmas lift",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-24T11:22:23+00:00",
+      "summary": "",
+      "category": "finance",
+      "score": 4.973
+    },
+    {
+      "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-24T12:23:49+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 5.738
-    },
-    {
-      "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUFMeGZoaWc1WVYzMzdldmkzelF6bjZtMkZCOThKeG1WVW45VFNtbDk3bHdEUWRHS3dFdHBXWU9vMGRTOTBWTnJLb3V4cGhSeWRWWktNNTZDdkhWYzRuQXlacjJRUmJCU0xveFBhcDVLcXA4U0JHM2luRVhxU3JYYl9mOEhHS1VHMWNFTUl6Nm1YbkljcGhHSzVzTjdZQkN6V2I2ZlJHZXM?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-24T04:06:00+00:00",
-      "summary": "",
-      "category": "resources",
-      "score": 5.088
-    },
-    {
-      "title": "US, China extend trade truce by six months amid AI chip tensions",
-      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "published_at": "2026-12-24T03:37:00+00:00",
-      "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
-      "category": "politics",
-      "score": 5.086
-    },
-    {
-      "title": "Thailand moves to curb pollution from rare earths mining",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDZ6MEJaUGtvbHdTY21CU0VkTzdYd1NEVzZud0VkdGhUWjhTdkRpaWxjNFNYTndiUHl0VVQwNng1QklaSnNTQ2EwVUJxckItZFd6ZjEwd1hmNVpoa295SnJGbXNfWGRFY3BFYUlRVzJFeTcwNTlJamJzZnROdWQwYUFRaGtuVjhJbU1IQmVDbEQ3LW9rbE50d0xPc0ZtY2RmRkVSbUNaOGhkRHIwZzJxWjdPV0w?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-24T03:49:00+00:00",
-      "summary": "",
-      "category": "resources",
-      "score": 5.028
+      "score": 4.73
     }
   ],
   "hero_history": [
+    "Sale of Meta smart glasses banned in Netherlands",
     "OpenAI to resume internal use of AI model whose agents planned wedding",
     "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
     "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
     "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
     "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
     "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-    "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports"
+    "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
   ]
 }

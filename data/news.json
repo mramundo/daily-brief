@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-23T22:53:55.865073+00:00",
+  "updated": "2026-12-24T05:59:32.410383+00:00",
   "hero": {
-    "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
     "source": "Reuters",
-    "published_at": "2026-12-23T21:18:44+00:00",
+    "published_at": "2026-12-24T05:08:11+00:00",
     "summary": "",
-    "category": "conflicts",
-    "score": 7.011
+    "category": "tech",
+    "score": 7.249
   },
   "items": [
     {
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-23T17:51:13+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 6.246
-    },
-    {
-      "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-      "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-      "source": "France 24",
-      "published_at": "2026-12-23T16:23:33+00:00",
-      "summary": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the runoff vote the day after May Day rallies. Andrew Smith, Reade",
-      "category": "politics",
-      "score": 5.341
-    },
-    {
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-23T17:09:17+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 5.2
-    },
-    {
-      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-23T21:51:00+00:00",
+      "published_at": "2026-12-23T22:40:26+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 4.802
+      "score": 5.738
+    },
+    {
+      "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUFMeGZoaWc1WVYzMzdldmkzelF6bjZtMkZCOThKeG1WVW45VFNtbDk3bHdEUWRHS3dFdHBXWU9vMGRTOTBWTnJLb3V4cGhSeWRWWktNNTZDdkhWYzRuQXlacjJRUmJCU0xveFBhcDVLcXA4U0JHM2luRVhxU3JYYl9mOEhHS1VHMWNFTUl6Nm1YbkljcGhHSzVzTjdZQkN6V2I2ZlJHZXM?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-24T04:06:00+00:00",
+      "summary": "",
+      "category": "resources",
+      "score": 5.088
+    },
+    {
+      "title": "US, China extend trade truce by six months amid AI chip tensions",
+      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "published_at": "2026-12-24T03:37:00+00:00",
+      "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+      "category": "politics",
+      "score": 5.086
+    },
+    {
+      "title": "Thailand moves to curb pollution from rare earths mining",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDZ6MEJaUGtvbHdTY21CU0VkTzdYd1NEVzZud0VkdGhUWjhTdkRpaWxjNFNYTndiUHl0VVQwNng1QklaSnNTQ2EwVUJxckItZFd6ZjEwd1hmNVpoa295SnJGbXNfWGRFY3BFYUlRVzJFeTcwNTlJamJzZnROdWQwYUFRaGtuVjhJbU1IQmVDbEQ3LW9rbE50d0xPc0ZtY2RmRkVSbUNaOGhkRHIwZzJxWjdPV0w?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-24T03:49:00+00:00",
+      "summary": "",
+      "category": "resources",
+      "score": 5.028
     }
   ],
   "hero_history": [
+    "OpenAI to resume internal use of AI model whose agents planned wedding",
     "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
     "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
     "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
     "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
     "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
     "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
-    "OpenAI halts experiment after AI agents pursue own goals including group wedding"
+    "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports"
   ]
 }

@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-25T05:56:38.546262+00:00",
+  "updated": "2026-12-25T13:42:00.413275+00:00",
   "hero": {
-    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+    "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
     "source": "Reuters",
-    "published_at": "2026-12-24T23:57:18+00:00",
+    "published_at": "2026-12-25T11:16:01+00:00",
     "summary": "",
     "category": "conflicts",
-    "score": 5.147
+    "score": 9.004
   },
   "items": [
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-25T04:23:59+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 4.998
-    },
-    {
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T03:58:01+00:00",
-      "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-      "category": "conflicts",
-      "score": 4.868
-    },
-    {
-      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-25T00:17:18+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 4.505
-    },
-    {
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
-      "published_at": "2026-12-24T21:34:42+00:00",
-      "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "published_at": "2026-12-25T09:14:22+00:00",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
       "category": "science",
-      "score": 4.289
+      "score": 7.803
+    },
+    {
+      "title": "Trump refuses to rule out military action against Cuba",
+      "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+      "source": "France 24",
+      "published_at": "2026-12-25T09:37:54+00:00",
+      "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he woul",
+      "category": "politics",
+      "score": 5.912
+    },
+    {
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-12-25T13:03:48+00:00",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "category": "conflicts",
+      "score": 5.571
+    },
+    {
+      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE5tVndUUjM3Rms0VlVKS2JvVVhGcFM0WkRjV0dzTUtrOWxybTFtZGhWeE1KSG0yWGZEZUFhREpCN0JtZTFEVk03ZGkxYkVYaVhlS05BSXB3TFRMVVhPMW45d01rMGQtenNsUWNBV1NOR2t4b0Z3TXo1V20zMzdjVjVyVmNBLUhlZEdiOVZuWmszY2RCQmlsekZxTWxha2ZvQWxoMUhORmJBNmFs?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-25T08:47:00+00:00",
+      "summary": "",
+      "category": "finance",
+      "score": 5.1
     }
   ],
   "hero_history": [
+    "Russia and Ukraine swap accusations over Christmas ceasefire",
     "Ukraine and Russia trade blame over violations as Christmas truce begins",
     "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
     "Sale of Meta smart glasses banned in Netherlands",
     "OpenAI to resume internal use of AI model whose agents planned wedding",
     "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
     "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
-    "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
-    "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters"
+    "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket"
   ]
 }

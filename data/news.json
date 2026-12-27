@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-26T21:46:39.739986+00:00",
+  "updated": "2026-12-27T05:40:46.256982+00:00",
   "hero": {
-    "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-12-26T19:42:19+00:00",
-    "summary": "",
-    "category": "conflicts",
-    "score": 7.07
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published_at": "2026-12-27T05:17:18+00:00",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "category": "politics",
+    "score": 4.824
   },
   "items": [
+    {
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-27T04:11:01+00:00",
+      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "category": "conflicts",
+      "score": 4.579
+    },
     {
       "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
@@ -17,16 +26,16 @@
       "published_at": "2026-12-26T20:29:00+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 6.259
+      "score": 4.503
     },
     {
-      "title": "Amazon Holds Talks With OpenAI and Meta on AI Shopping Agents",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakhRSHRwS3FiamVYN1c5Y2ZwYTNDNlJIdnRNY09xcnRVZTRxeXdUcFg3MmlHS2lQU3htSjlaMVlUVnl5aE05dHhWM01NcU1WRlRXa0FvSjMxRkRSdWFJOFpodVVyT1AtNlZEdnEzd3J2Wm1ZRTJoX0NJT3FQcUtOcjV4d1cwWXZUMnR2UHN6dTIwaHhLY0NnUFdjdmtCNzZZSlpiUkFQaEc4ZE9oVTZYX3VZcWtva0dMRzVxWU1PM0w?oc=5",
-      "source": "ClashReport",
-      "published_at": "2026-12-26T19:40:00+00:00",
+      "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNUdmb2YyODdmQmRpbUhUTkVpaldIVVJ6YVRzN2ktRHAyeE9fMlNfUHlNZ1llNUo1M3BqbXh2VUlwSFd0NDdOcWdwY1ZxMk02OFp1eXdhZWZxemVVNDVOWHNZN1hLSzA5MXdPT2t1NkU0ZDdKcDZIWkp3NlA3V2tJRUpid0Job2Facm5GM1FSVlBRb25KY1p4NGVpeldsbGlIVkFHaEFHQndkSXZYbkVKQjgycVBLZkRWcmxLRlY5NFV5akNMaUNKWUx1aFVWcEFQUVdkNTlOa0hUU24teFo1b2c0WWNHTklFMFlTdTdWYk9XUGxfMWpQbGVoUDJncmFx0gGGAkFVX3lxTFBtbHVzTERwZV96MGdCenRxX01wSFhzTnQ4WjJ1MmJLMnBHamhFLVVKRUVRa25fMFBDaGVuSm90OXdqM2ppQTBvR3FPX2xaelN5TDZ0WE1ySGR1WHdKOFNYSEY0UFNKbUIwY1ZseVZsNG1lYm5TZG9OSW1CTl85YlpNT3hvVE9yU20tVTZ2UGR4T01TM0ZkWnFLTS1LRXdfY0FDTEpnUEgzTFd2UVl2SUJnY1daaFExaWRTdkVSRHhTTWx5NlZiU0RVZzBsOEcxQTdSWTB1OTJFb3gzM3A0V1ZTTkZ6QkJaMnJvU3pBRFVjaHh0SmthV3FScFRlYl84ZkdaY2F4Z1E?oc=5",
+      "source": "Livemint",
+      "published_at": "2026-12-27T04:47:13+00:00",
       "summary": "",
       "category": "tech",
-      "score": 5.647
+      "score": 3.867
     },
     {
       "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
@@ -35,26 +44,17 @@
       "published_at": "2026-12-26T20:35:02+00:00",
       "summary": "",
       "category": "tech",
-      "score": 5.251
-    },
-    {
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-26T15:13:38+00:00",
-      "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "category": "politics",
-      "score": 4.274
+      "score": 3.778
     }
   ],
   "hero_history": [
+    "Hezbollah's top military commander killed in Israeli air strike",
     "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
     "MTB_pl Stock Analysis: Prediction, Earnings, Dividend",
     "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
     "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
     "Russia and Ukraine swap accusations over Christmas ceasefire",
     "Ukraine and Russia trade blame over violations as Christmas truce begins",
-    "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-    "Sale of Meta smart glasses banned in Netherlands"
+    "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal"
   ]
 }

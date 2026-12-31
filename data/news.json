@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-30T19:28:47.460030+00:00",
+  "updated": "2026-12-31T06:14:43.232130+00:00",
   "hero": {
-    "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-    "source": "Reuters",
-    "published_at": "2026-12-30T18:43:15+00:00",
+    "title": "Research articles",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVdBOFEyb2R5VzBxZnNtdWNxa1VvZExYZ3dJc1JiMnFIbzg3Vk5VazN5bTV0bk1Mcl9CVkFuNzlSNXhWSVVMb2RYbmxrRk9VcGE0UTBIQVMwRVV1MGNRVGlNVGVGakpQdUZ3MTQzbUp3R09fOXgtaWpqMW5wc3ZVSGgtVmNDTHh1MDlkVUNIa2RQUnhndnZoSUVFSnJVZzJZS0FISWtINVJwamxQb0E?oc=5",
+    "source": "Nature",
+    "published_at": "2026-12-31T00:24:29+00:00",
     "summary": "",
-    "category": "tech",
-    "score": 7.467
+    "category": "science",
+    "score": 7.921
   },
   "items": [
     {
-      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-30T17:55:00+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 7.221
-    },
-    {
-      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-30T17:39:45+00:00",
+      "published_at": "2026-12-30T19:48:36+00:00",
       "summary": "",
       "category": "tech",
-      "score": 6.964
+      "score": 4.99
     },
     {
-      "title": "Research articles",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTDF0RjFuQ0RWVXY5d2NJRU9XM2lTMkZhVUdSV2xUYm1HTjRBNVhXN1ZtUjdRSF9tZjh0RVNIY1BXMmZUVVppWlRLd2F5anhWUkdwQmUyOVRiRkU1bTgwMzk5NHZOWXBfVGlWRnV1YmdxcGVQY2lDQzZPOXpQYzZjLU9UVGlZRGdwRl9rN0xXTjc3VTFCdUdqN3FEZFFCSUNRYWtRbmNqc0syX0k5cFhnR3dGWWpJWmZPb0ZmaDFOX1huUQ?oc=5",
-      "source": "Nature",
-      "published_at": "2026-12-30T07:57:23+00:00",
+      "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-31T02:36:49+00:00",
       "summary": "",
-      "category": "science",
-      "score": 6.88
+      "category": "conflicts",
+      "score": 4.312
     },
     {
-      "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-      "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
-      "source": "© Jean-Marc Barrère, Hans Lucas via AFP",
-      "published_at": "2026-12-30T16:12:07+00:00",
-      "summary": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French compan",
-      "category": "politics",
-      "score": 4.706
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-12-31T04:03:45+00:00",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "category": "conflicts",
+      "score": 4.214
+    },
+    {
+      "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVBTRDZscmhiVHhGbVp4dS10TktpY1E0VXppbEthQ0kwdlFNVjlSdTlDUnloak1XVzJpODQtRWZGSHVDTm5tOGdOMzUwVDEzWGJQQnNoaFdTMTgzNm5lbVBKa3I4RW04bjFqMmNOSHo1M2ptYmp2MDg1YlpGMGprWmN3elhBSmlTLU1BNWxfcV9zaWJzVTU4WWhzdGc5bjZINmRoVWJKb3VobzlHYjNVRQ?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-31T05:03:00+00:00",
+      "summary": "",
+      "category": "tech",
+      "score": 4.091
     }
   ],
   "hero_history": [
+    "Research articles",
     "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
     "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
     "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
     "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
     "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
     "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-    "Serbia's student-led movement declares victory in presidential election",
-    "Ukraine"
+    "Serbia's student-led movement declares victory in presidential election"
   ]
 }

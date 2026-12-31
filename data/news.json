@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-31T06:14:43.232130+00:00",
+  "updated": "2026-12-31T14:33:59.838566+00:00",
   "hero": {
-    "title": "Research articles",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVdBOFEyb2R5VzBxZnNtdWNxa1VvZExYZ3dJc1JiMnFIbzg3Vk5VazN5bTV0bk1Mcl9CVkFuNzlSNXhWSVVMb2RYbmxrRk9VcGE0UTBIQVMwRVV1MGNRVGlNVGVGakpQdUZ3MTQzbUp3R09fOXgtaWpqMW5wc3ZVSGgtVmNDTHh1MDlkVUNIa2RQUnhndnZoSUVFSnJVZzJZS0FISWtINVJwamxQb0E?oc=5",
-    "source": "Nature",
-    "published_at": "2026-12-31T00:24:29+00:00",
+    "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+    "source": "AP News",
+    "published_at": "2026-12-31T11:11:00+00:00",
     "summary": "",
-    "category": "science",
-    "score": 7.921
+    "category": "conflicts",
+    "score": 6.694
   },
   "items": [
     {
-      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-30T19:48:36+00:00",
+      "title": "Research articles",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQTVfUVZqeklCR29NeGZ5bkF1RUdEVXZrai00ZF9vMkh4QXRsdUpoOUxtcGRKamhiamNTNU95R3JxQncwaDhjRkYyWjdqUU9nMFkzdWdtNWFZZU5fbG9Gbm9VM3Q3LXB4NTAzZlVWcm40ZFoyUncwNXFlbk9VS09pZFhWY2N0QnVfTi1fX3Zvbm1NaU0?oc=5",
+      "source": "Nature",
+      "published_at": "2026-12-31T13:25:43+00:00",
       "summary": "",
-      "category": "tech",
-      "score": 4.99
+      "category": "science",
+      "score": 6.078
     },
     {
-      "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-31T02:36:49+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 4.312
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published_at": "2026-12-31T04:03:45+00:00",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "category": "conflicts",
-      "score": 4.214
-    },
-    {
-      "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVBTRDZscmhiVHhGbVp4dS10TktpY1E0VXppbEthQ0kwdlFNVjlSdTlDUnloak1XVzJpODQtRWZGSHVDTm5tOGdOMzUwVDEzWGJQQnNoaFdTMTgzNm5lbVBKa3I4RW04bjFqMmNOSHo1M2ptYmp2MDg1YlpGMGprWmN3elhBSmlTLU1BNWxfcV9zaWJzVTU4WWhzdGc5bjZINmRoVWJKb3VobzlHYjNVRQ?oc=5",
+      "title": "Funerals for Palestinians killed in Israeli airstrike in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVVNHRThNZ25TQnprNWdjRnYyRjk3YUc2S3J1QS1FLW0zMmNOX29qdzNjelFvbG96R2p6WGFFUG9PNDhMcGItSVRKeUhoWDJqczloaDNpVFJDM1ZiYWdadllGWVRoYXI2c1hianR4cEp0VW5SNWZWTjJPN2c1TzlfNzFnazNmeTUwMnNYT3pPaGhLalBvUEdXZDVmS01lWjBwcldKUURfcnkzbjFVWlI3SVdxSlJCUlFqaW9Z?oc=5",
       "source": "AP News",
-      "published_at": "2026-12-31T05:03:00+00:00",
+      "published_at": "2026-12-31T12:08:00+00:00",
+      "summary": "",
+      "category": "conflicts",
+      "score": 5.181
+    },
+    {
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "source": "The Verge",
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns,",
+      "category": "tech",
+      "score": 4.297
+    },
+    {
+      "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdl90NG43Nl94MnFiekFnZ0Y3TGcwYTFETmNPdEhUeXI1TFpISExydjZrNUVHNDJyZ0FYNzB1UHNsRGZHc2dJeXVSbGh0UXZyRnZfajJ5ME5nMnExdzhSUXM0a1FGV1FMOTA2UWFFTjJtaElhWUhHaVRSWnlLaXYtUHM5cDUxRnVEdzdlaWI4SWdaYURjV1I5eTR1VlBrM1ZKMmVDZFdiTEFsN296UFNmT3dZMWJpZnc?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-31T10:13:25+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.091
+      "score": 4.186
     }
   ],
   "hero_history": [
+    "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
     "Research articles",
     "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
     "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
     "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
     "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
     "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-    "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-    "Serbia's student-led movement declares victory in presidential election"
+    "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
   ]
 }

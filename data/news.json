@@ -1,60 +1,60 @@
 {
-  "updated": "2027-01-02T06:04:43.365357+00:00",
+  "updated": "2027-01-02T13:38:53.705690+00:00",
   "hero": {
-    "title": "Research articles",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUxvWDI4aDZ5UnowRFktOEJwbU4zcTBiUGMxa29CUEMzcFNwV0RPY1ZPanViYmt4SE9Zb1ZhRnJUWlRyVVBnemlyYmJsYlJaRTBxX2ZQZjVLVzJHcHpXT1VsM2d0SVZtT3FVakp1Z0VsdzQxZ3hWSnE3eVEzVzlsYk42RGdnT29xVlhHQTJVMDdkMUlMVHJtbEFibkVaTlBKVDBUUU40VlhFOFk4?oc=5",
-    "source": "Nature",
-    "published_at": "2027-01-02T01:52:46+00:00",
+    "title": "US restricts China's access to AI chips following Nvidia scandal",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+    "source": "Reuters",
+    "published_at": "2027-01-02T05:49:06+00:00",
     "summary": "",
-    "category": "science",
-    "score": 5.682
+    "category": "tech",
+    "score": 5.562
   },
   "items": [
     {
-      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-      "source": "AP News",
-      "published_at": "2027-01-01T23:56:00+00:00",
-      "summary": "",
-      "category": "conflicts",
-      "score": 5.114
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2027-01-02T10:51:56+00:00",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+      "category": "finance",
+      "score": 5.412
     },
     {
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+      "title": "Research articles",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFFqZlBlX2k3N1NmaEJaU1NvUXpXYjg3a1g1cG4tX3lQMlRUZTBMOWVuZDk2OVlOMmJFWXl6OXRWa1NvRTFEM3llRV9NTlFnWGlCTVNhUEIyeGtya3lLTDBCRHZwOUl4WDJtVjZ0UHZKTzdOWGZUU2wyalAxU0xWNXhRQzRHT3FqVEk4NWxKcUwyVVpDU0RvUjNuUWNrU2NCZk1VcGxScC14Q08wWUU0T2lCZ0NCRlVDazg5ajZ2eF9wSGdqSEc4?oc=5",
+      "source": "Nature",
+      "published_at": "2027-01-02T05:37:17+00:00",
+      "summary": "",
+      "category": "science",
+      "score": 4.736
+    },
+    {
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2027-01-02T11:15:04+00:00",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "category": "conflicts",
+      "score": 4.177
+    },
+    {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-02T05:54:38+00:00",
+      "published_at": "2027-01-02T12:32:39+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 4.27
-    },
-    {
-      "title": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5",
-      "source": "Escudo Digital",
-      "published_at": "2027-01-02T05:05:01+00:00",
-      "summary": "",
-      "category": "tech",
-      "score": 3.85
-    },
-    {
-      "title": "Taiwan vice president made rare visit to Austria, official says",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T02:06:02+00:00",
-      "summary": "",
-      "category": "politics",
-      "score": 3.763
+      "score": 4.107
     }
   ],
   "hero_history": [
+    "US restricts China's access to AI chips following Nvidia scandal",
     "Research articles",
     "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "Research articles",
     "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
     "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
     "Research articles",
-    "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-    "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports"
+    "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says"
   ]
 }

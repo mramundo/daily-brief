@@ -1,60 +1,60 @@
 {
-  "updated": "2027-01-01T19:49:03.882984+00:00",
+  "updated": "2027-01-02T06:04:43.365357+00:00",
   "hero": {
-    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-    "source": "The Verge",
-    "published_at": "2027-01-01T16:56:47+00:00",
-    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported ea",
-    "category": "tech",
-    "score": 5.471
+    "title": "Research articles",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUxvWDI4aDZ5UnowRFktOEJwbU4zcTBiUGMxa29CUEMzcFNwV0RPY1ZPanViYmt4SE9Zb1ZhRnJUWlRyVVBnemlyYmJsYlJaRTBxX2ZQZjVLVzJHcHpXT1VsM2d0SVZtT3FVakp1Z0VsdzQxZ3hWSnE3eVEzVzlsYk42RGdnT29xVlhHQTJVMDdkMUlMVHJtbEFibkVaTlBKVDBUUU40VlhFOFk4?oc=5",
+    "source": "Nature",
+    "published_at": "2027-01-02T01:52:46+00:00",
+    "summary": "",
+    "category": "science",
+    "score": 5.682
   },
   "items": [
     {
-      "title": "Tens of thousands rally in Istanbul in support of Palestine",
-      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published_at": "2027-01-01T15:14:24+00:00",
-      "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-      "category": "conflicts",
-      "score": 5.414
-    },
-    {
-      "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
       "source": "AP News",
-      "published_at": "2027-01-01T17:41:00+00:00",
+      "published_at": "2027-01-01T23:56:00+00:00",
       "summary": "",
       "category": "conflicts",
-      "score": 5.246
+      "score": 5.114
     },
     {
-      "title": "Research articles",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTmh4TGV3MVZ4blZOUlQ1cHR2VW03TFMtb25GNEpSZDRxeTJDeUdUVEg2WnRmZ1FHMTdMTWNRX1otVjFlQkQyNzVTZVFocDFIQXJWSGR1cE9WMkxqcFJmb3p3TjhqcXJkVURPdHBMTTAtbGZlcjk1WkNiV21FQ3JGUE9uN0hlcmxWVGVKY2o2UFJSTkU?oc=5",
-      "source": "Nature",
-      "published_at": "2027-01-01T13:14:31+00:00",
-      "summary": "",
-      "category": "science",
-      "score": 5.031
-    },
-    {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-01T14:07:09+00:00",
+      "published_at": "2027-01-02T05:54:38+00:00",
+      "summary": "",
+      "category": "conflicts",
+      "score": 4.27
+    },
+    {
+      "title": "Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5",
+      "source": "Escudo Digital",
+      "published_at": "2027-01-02T05:05:01+00:00",
       "summary": "",
       "category": "tech",
-      "score": 4.342
+      "score": 3.85
+    },
+    {
+      "title": "Taiwan vice president made rare visit to Austria, official says",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T02:06:02+00:00",
+      "summary": "",
+      "category": "politics",
+      "score": 3.763
     }
   ],
   "hero_history": [
+    "Research articles",
     "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "Research articles",
     "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
     "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
     "Research articles",
     "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-    "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-    "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire"
+    "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports"
   ]
 }
